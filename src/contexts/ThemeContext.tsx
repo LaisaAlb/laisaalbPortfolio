@@ -1,51 +1,62 @@
-import { createContext, useContext, useEffect, useMemo, useState } from "react"
+import { createContext, useContext, useEffect, useMemo, useState, type ReactNode, } from "react"
 
 type Theme = "light" | "dark"
 
 type ThemeContextValue = {
   theme: Theme
+  isDark: boolean
   toggleTheme: () => void
-  setTheme: (t: Theme) => void
+  setTheme: (
+    theme: Theme,
+  ) => void
 }
 
-const ThemeContext = createContext<ThemeContextValue | null>(null)
-
-function applyThemeToHtml(theme: Theme) {
-  const root = document.documentElement 
-  root.classList.toggle("dark", theme === "dark")
-  root.setAttribute("data-theme", theme) 
-}
+const ThemeContext = createContext<ThemeContextValue | undefined>(undefined)
+const THEME_STORAGE_KEY = "theme"
 
 function getInitialTheme(): Theme {
-  const saved = localStorage.getItem("theme") as Theme | null
-  if (saved === "light" || saved === "dark") return saved
-  return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"
+  if (typeof window === "undefined") {
+    return "light"
+  }
+  const savedTheme = localStorage.getItem(THEME_STORAGE_KEY)
+  if (savedTheme === "light" || savedTheme === "dark") {
+    return savedTheme
+  }
+  return window.matchMedia("(prefers-color-scheme: dark)",).matches ? "dark" : "light"
 }
 
-export function ThemeProvider({ children }: { children: React.ReactNode }) {
-  const [theme, setThemeState] = useState<Theme>(() => getInitialTheme())
+function applyThemeToHtml(theme: Theme) {
+  const root = document.documentElement
+  root.classList.toggle("dark", theme === "dark")
+  root.dataset.theme = theme
+  root.style.colorScheme = theme
+}
 
-  function setTheme(t: Theme) {
-    setThemeState(t)
-    localStorage.setItem("theme", t)
-    applyThemeToHtml(t)
-  }
-
-  function toggleTheme() {
-    setTheme(theme === "dark" ? "light" : "dark")
-  }
-
+export function ThemeProvider({ children }: { children: ReactNode }) {
+  const [theme, setTheme] = useState<Theme>(getInitialTheme)
+  const isDark = theme === "dark"
   useEffect(() => {
     applyThemeToHtml(theme)
-  }, []) 
+    localStorage.setItem(THEME_STORAGE_KEY, theme)
+  }, [theme])
 
-  const value = useMemo(() => ({ theme, toggleTheme, setTheme }), [theme])
+  function toggleTheme() {
+    setTheme((currentTheme) => currentTheme === "dark" ? "light" : "dark")
+  }
 
-  return <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>
+  const value = useMemo(() => ({ theme, isDark, toggleTheme, setTheme }), [theme, isDark],)
+
+  return (
+    <ThemeContext.Provider value={value}>
+      {children}
+    </ThemeContext.Provider>
+  )
 }
 
 export function useTheme() {
-  const ctx = useContext(ThemeContext)
-  if (!ctx) throw new Error("useTheme must be used within ThemeProvider")
-  return ctx
+  const context = useContext(ThemeContext)
+  if (!context) {
+    throw new Error("useTheme must be used within ThemeProvider")
+  }
+  return context
 }

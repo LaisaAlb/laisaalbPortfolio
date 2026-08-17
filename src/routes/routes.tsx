@@ -1,41 +1,20 @@
-import { Routes, Route } from "react-router-dom"
-import MainLayout from "../layout/MainLayout"
-import { useIsMobile } from "../hooks/useIsMobile"
+import {
+  Route,
+  Routes,
+} from "react-router-dom"
 
-import Home from "../pages/Hero/Hero"
-import About from "../pages/About/About"
-import Skills from "../pages/Skills/SkillsSection" 
-import Experience from "../pages/Experience/Experience"
-import Projects from "../pages/Projects/Projects"
-import Education from "../pages/EducationSection/EducationSection" 
-import Contact from "../pages/Contact/Contact"
-import MobileHome from "../pages/MobileHome/MobileHome" 
+import MainLayout from "../layout/MainLayout"
+import Home from "../pages/Home"
 
 export default function AppRoutes() {
-  const isMobile = useIsMobile()
-
   return (
     <Routes>
       <Route element={<MainLayout />}>
-        <Route path="/contact" element={<Contact />} />
-
-        {isMobile ? (
-          <>
-            <Route path="/" element={<MobileHome />} />
-            <Route path="*" element={<MobileHome />} />
-          </>
-        ) : (
-          <>
-            <Route path="/" element={<Home />} />
-            <Route path="/about" element={<About />} />
-            <Route path="/skills" element={<Skills />} />
-            <Route path="/experience" element={<Experience />} />
-            <Route path="/projects" element={<Projects />} />
-            <Route path="/education" element={<Education />} />
-          </>
-        )}
+        <Route
+          path="/"
+          element={<Home />}
+        />
       </Route>
     </Routes>
   )
 }
-

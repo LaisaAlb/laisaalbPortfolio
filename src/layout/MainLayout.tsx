@@ -1,25 +1,12 @@
-import { Outlet } from "react-router-dom"
-import Sidebar from "./Sidebar"
-import PageHeader from "../components/Header/Header"
+import {Outlet} from "react-router-dom"
+import Navbar from "../components/Navbar/Navbar"
+import Footer from "../components/Footer/Footer"
 
 export default function MainLayout() {
   return (
-    <div className="min-h-screen bg-bg text-text">
-      <Sidebar />
-
-      <main
-        className="
-          min-h-screen
-          flex justify-center md:justify-start
-          pt-4 md:pt-2
-          md:ml-64
-        "
-      >
-        <div className="w-full max-w-md md:max-w-none px-4 md:px-6">
-          <PageHeader />
-          <Outlet />
-        </div>
-      </main>
+    <div className="min-h-screen overflow-x-hidden">
+      <Navbar />
+      <main><Outlet /></main>
     </div>
   )
 }

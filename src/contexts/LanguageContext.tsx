@@ -1,21 +1,60 @@
-import { createContext, useContext, useState, ReactNode } from 'react'
-import { pt } from '../i18n/pt'
-import { en } from '../i18n/en'
-import { es } from '../i18n/es'
+import {
+  createContext,
+  useContext,
+  useEffect,
+  useState,
+  type ReactNode,
+  type Dispatch,
+  type SetStateAction,
+} from "react"
+
+import { pt } from "../i18n/pt"
+import { en } from "../i18n/en"
+import { es } from "../i18n/es"
 
 const languages = { pt, en, es }
-type Lang = keyof typeof languages
+
+export type Lang = keyof typeof languages
 
 type LanguageContextType = {
   language: Lang
-  setLanguage: React.Dispatch<React.SetStateAction<Lang>>
+  setLanguage: Dispatch<SetStateAction<Lang>>
   t: typeof pt
 }
 
-const LanguageContext = createContext<LanguageContextType | undefined>(undefined)
+const LanguageContext = createContext<LanguageContextType | undefined>(
+  undefined,
+)
 
-export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [language, setLanguage] = useState<Lang>('pt')
+export function LanguageProvider({
+  children,
+}: {
+  children: ReactNode
+}) {
+  const [language, setLanguage] = useState<Lang>(() => {
+    const savedLanguage = localStorage.getItem("language")
+
+    if (
+      savedLanguage === "pt" ||
+      savedLanguage === "en" ||
+      savedLanguage === "es"
+    ) {
+      return savedLanguage
+    }
+
+    return "pt"
+  })
+
+  useEffect(() => {
+    localStorage.setItem("language", language)
+
+    document.documentElement.lang =
+      language === "pt"
+        ? "pt-BR"
+        : language === "en"
+          ? "en"
+          : "es"
+  }, [language])
 
   return (
     <LanguageContext.Provider
@@ -32,8 +71,12 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
 export function useLanguage() {
   const context = useContext(LanguageContext)
+
   if (!context) {
-    throw new Error('useLanguage must be used within LanguageProvider')
+    throw new Error(
+      "useLanguage must be used within LanguageProvider",
+    )
   }
+
   return context
 }

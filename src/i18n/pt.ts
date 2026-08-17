@@ -1,27 +1,96 @@
 export const pt = {
   nav: {
-    about: 'Sobre',
-    experience: 'Experiência',
-    projects: 'Projetos',
-    skills: 'Habilidades',
-    contact: 'Contato',
+    projects: "Projetos",
+    services: "Serviços",
+    about: "Sobre",
+    experience: "Experiência",
+    skills: "Habilidades",
+    education: "Formação",
+    contact: "Contato",
+    curriculum: "Currículo",
+    openMenu: "Abrir menu",
+    closeMenu: "Fechar menu",
+    home: "Início",
+    mainNavigation: "Navegação principal",
+    mobileNavigation: "Navegação mobile",
+    footerDescription: "Engenharia de Software · Produto · UX e Acessibilidade",
   },
   hero: {
-    titleLine1: "Construo experiências com",
-    titleLine2: "Códigos e Criatividade",
-    role: "Desenvolvedora Front-end",
+    rotatingRoles: [
+      "Engenheira de Software",
+      "Produto + Solução",
+      "UX & Acessibilidade",
+    ],
+
+    headline: {
+      beforeCode: "Criando soluções digitais com",
+      code: "código",
+      product: "produto",
+      connector: "e",
+      experience: "experiência",
+    },
+
     description:
-      "Desenvolvo interfaces que unem estética, usabilidade e performance. Acredito que um bom design começa no detalhe e termina na experiência do usuário.",
-    cta: "Entre em Contato",
-    imageAlt: "Foto de Laísa Albuquerque",
+      "Transformo problemas e regras de negócio em produtos digitais acessíveis, escaláveis e bem desenhados.",
+
+    actions: {
+      projects: "Ver projetos",
+      contact: "Vamos conversar",
+    },
+
+    developmentCard: {
+      eyebrow: "Desenvolvimento",
+      title: "Código com contexto",
+      engineering: "Engenharia",
+      product: "Produto",
+    },
+
+    availability: {
+      status: "Disponível",
+      text: "Aberta a oportunidades",
+    },
+
+    experienceCard: {
+      label: "Experiência",
+      text: "3+ anos construindo produtos",
+    },
+
+    imageAlt: "Ilustração de Laísa Albuquerque",
   },
   about: {
     greeting: "MUITO PRAZER,",
     title: "SOU",
     name: "LAÍSA ALBUQUERQUE",
-    p1: "Sou uma pessoa apaixonada pela vida e por tudo que me desafia a ir além. Antes de mais nada, prazer, sou Laísa. Gosto de praticar esportes, viver aventuras, ouvir música e assistir séries de suspense e ação. Acredito que a vida faz mais sentido quando é compartilhada com as pessoas que amamos. Busco inspirar aqueles que convivem comigo a correr atrás de seus objetivos e sonhos — e faço isso da maneira que acredito ser possível: correndo atrás dos meus e, talvez, me tornando exemplo no caminho.",
-    p2: "Foi com essa mentalidade que encontrei na tecnologia um caminho onde pude unir paixão, aprendizado e evolução constante. Hoje me sinto realizada por estar trilhando essa jornada, buscando conhecimento todos os dias e me desafiando a crescer tanto profissional quanto pessoalmente. Acredito no potencial transformador da tecnologia e sei que o futuro é promissor — e estou animada para tudo o que ainda está por vir.",
-    cv: "Baixar CV",
+    p1:
+      "Sou uma pessoa apaixonada pela vida e por tudo que me desafia a ir além. Antes de mais nada, prazer, sou Laísa. Gosto de praticar esportes, viver aventuras, ouvir música e assistir séries de suspense e ação. Acredito que a vida faz mais sentido quando é compartilhada com as pessoas que amamos. Busco inspirar aqueles que convivem comigo a correr atrás de seus objetivos e sonhos — e faço isso da maneira que acredito ser possível: correndo atrás dos meus e, talvez, me tornando exemplo no caminho.",
+    p2:
+      "Foi com essa mentalidade que encontrei na tecnologia um caminho onde pude unir paixão, aprendizado e evolução constante. Hoje me sinto realizada por estar trilhando essa jornada, buscando conhecimento todos os dias e me desafiando a crescer tanto profissional quanto pessoalmente. Acredito no potencial transformador da tecnologia e sei que o futuro é promissor — e estou animada para tudo o que ainda está por vir.",
+
+    imageAlt: "Foto de Laísa Albuquerque",
+
+    imageTag: "Software · Produto · UX",
+
+    approach: {
+      label: "Minha abordagem",
+      title: "Tecnologia com contexto",
+    },
+
+    pillars: {
+      engineering: {
+        title: "Engenharia",
+        description: "Arquitetura, código e escalabilidade.",
+      },
+      product: {
+        title: "Produto",
+        description: "Problemas, contexto e regras de negócio.",
+      },
+      experience: {
+        title: "Experiência",
+        description: "Interface, acessibilidade e usabilidade.",
+      },
+    },
+
+    contact: "Vamos conversar",
   },
   skills: {
     title: "Habilidades",
@@ -35,143 +104,331 @@ export const pt = {
     creativity: "Criatividade e senso estético",
   },
   experience: {
-    title: "Experiência Profissional",
+    title: "Experiência",
+    header: {
+      start: "Uma trajetória entre",
+      engineering: "engenharia",
+      product: "produto",
+      connector: "e",
+      leadership: "liderança",
+      description:
+        "Experiências em que conecto engenharia de software, visão de produto e experiência do usuário para transformar problemas reais em soluções digitais.",
+    },
+    labels: {
+      about: "Minha atuação",
+      activities: "Principais atividades",
+      results: "Resultados e aprendizados",
+    },
     items: {
       1: {
         company: "Direito Ágil®",
         role: "Engenheira de Software",
-        type: "Tempo integral",
         period: "dez de 2025 - o momento",
+        type: "Tempo integral",
         location: "Rio de Janeiro, Brasil · Remoto",
         about:
-          "A Direito Ágil® é uma empresa focada no desenvolvimento de soluções tecnológicas para o setor jurídico, com o objetivo de otimizar processos, melhorar a experiência dos usuários e promover maior eficiência operacional por meio de sistemas modernos e intuitivos.",
+          "Atuo na evolução de produtos digitais voltados à gestão pública e à rede de proteção, conectando engenharia de software, regras de negócio e experiência do usuário. Transformo necessidades operacionais e fluxos complexos de atendimento em funcionalidades integradas, acessíveis e sustentáveis dentro do produto.",
         activities: [
-          "Atuação direta no desenvolvimento e evolução das interfaces do sistema, com foco em usabilidade, performance e clareza visual.",
-          "Proposição e implementação de melhorias visuais e funcionais, alinhadas às boas práticas de UI/UX e aos objetivos do produto.",
-          "Colaboração contínua com o time para aprimorar fluxos de navegação e reduzir fricções."
+          "Desenvolvimento e evolução de funcionalidades em Angular e TypeScript para diferentes módulos do SIAGI.",
+          "Transformação de regras de negócio e necessidades dos usuários em fluxos, componentes e comportamentos dentro do produto.",
+          "Integração do front-end com APIs REST, incluindo tratamento de estados, permissões, autenticação e diferentes perfis de acesso.",
+          "Atuação em módulos como atendimentos, gestão de casos, banco de pessoas, agendamentos e rede de enfrentamento.",
+          "Construção e evolução de componentes reutilizáveis, buscando consistência visual, manutenibilidade e escalabilidade.",
+          "Participação em decisões de produto e UX para reduzir fricções e tornar fluxos complexos mais claros para os usuários.",
         ],
         results: [
-          "Interfaces mais modernas, acessíveis e consistentes.",
-          "Fortalecimento das práticas de design centrado no usuário.",
-          "Evolução técnica no desenvolvimento front-end."
-        ]
+          "Participação na evolução contínua de uma plataforma utilizada em contextos reais de atendimento e gestão pública.",
+          "Maior consistência entre regras de negócio, comportamento da interface e necessidades operacionais dos usuários.",
+          "Ampliação da minha atuação para além da implementação, participando também de decisões de produto, arquitetura e experiência.",
+          "Contribuição para soluções digitais voltadas à proteção, atendimento e organização de serviços que alcançam milhares de mulheres.",
+        ],
+        technologies: [
+          "Angular",
+          "TypeScript",
+          "SCSS",
+          "Angular Material",
+          "RxJS",
+          "REST API",
+          "GIT | GitHub",
+        ],
+        skills: [
+          "Engenharia de Software",
+          "Regras de Negócio",
+          "Arquitetura de Componentes",
+          "UX/UI",
+          "Produto",
+          "Resolução de Problemas",
+        ],
       },
 
       2: {
-        company: "UniFavip Wyden — Projeto APAE | LTD",
-        role: "Tech Lead",
-        type: "Aprendiz",
-        period: "mar de 2025 - dez de 2025",
-        location: "Caruaru, Pernambuco, Brasil · Remoto",
+        company: "UniFavip Wyden · APAE Caruaru",
+        role: "Líder Técnica — Voz do Olhar",
+        period: "2026 - o momento",
+        type: "Projeto acadêmico",
+        location: "Caruaru, Pernambuco, Brasil",
         about:
-          "Projeto acadêmico voluntário desenvolvido em parceria com a APAE, com foco na criação de um sistema de apoio ao desenvolvimento cognitivo e motor de crianças com deficiência.",
+          "Lidero tecnicamente o desenvolvimento do Voz do Olhar, uma solução de tecnologia assistiva voltada à comunicação e ao desenvolvimento de pessoas autistas não verbais. Minha atuação conecta engenharia, produto, acessibilidade e validação em contexto real junto à APAE.",
         activities: [
-          "Liderança do projeto como Product Owner.",
-          "Organização e priorização do backlog.",
-          "Condução de cerimônias ágeis.",
-          "Atuação técnica com foco em acessibilidade."
+          "Responsabilidade por decisões técnicas e pela evolução da arquitetura da aplicação.",
+          "Organização e priorização do backlog, transformando necessidades identificadas em requisitos e entregas de produto.",
+          "Realização de visitas técnicas à APAE para compreender o contexto de uso e as necessidades de profissionais e crianças.",
+          "Transformação de feedbacks coletados em campo em melhorias de interface, acessibilidade e experiência do usuário.",
+          "Definição de fluxos para sessões, jogos, histórico e métricas de acompanhamento da utilização da plataforma.",
+          "Coordenação técnica da equipe e acompanhamento da implementação das funcionalidades priorizadas.",
         ],
         results: [
-          "Entrega de um sistema funcional.",
-          "Desenvolvimento de habilidades de liderança.",
-          "Impacto social positivo."
-        ]
+          "Construção de uma solução orientada por necessidades observadas diretamente no contexto real de uso.",
+          "Maior aproximação entre decisões técnicas, acessibilidade e experiência de crianças e profissionais.",
+          "Estruturação de mecanismos para registrar sessões, jogos e métricas de acompanhamento da evolução dos usuários.",
+          "Consolidação da minha atuação em liderança técnica, produto e desenvolvimento centrado no usuário.",
+        ],
+        technologies: [
+          "TypeScript",
+          "REST API",
+          "Tecnologia Assistiva",
+          "UX/UI",
+          "Acessibilidade",
+          "GIT | GitHub",
+        ],
+        skills: [
+          "Liderança Técnica",
+          "Gestão de Produto",
+          "Pesquisa com Usuários",
+          "Priorização de Backlog",
+          "Acessibilidade",
+          "Tomada de Decisão",
+        ],
       },
 
       3: {
-        company: "G3 Soluções em Tecnologia",
-        role: "Estágio em Desenvolvimento",
-        type: "Tempo integral",
-        period: "jun de 2024 - jun de 2025",
-        location: "Caruaru, Pernambuco, Brasil · Presencial",
+        company: "G3",
+        role: "Desenvolvedora Full Stack",
+        period: "",
+        type: "",
+        location: "",
         about:
-          "Empresa focada no desenvolvimento de sistemas corporativos e soluções web.",
+          "Atuei no desenvolvimento full stack de aplicações web, trabalhando entre interface, lógica de negócio, APIs e persistência de dados. A experiência ampliou minha compreensão sobre o funcionamento integrado das diferentes camadas de uma aplicação.",
         activities: [
-          "Manutenção e evolução de sistemas em Java.",
-          "Desenvolvimento web com Angular e React.",
-          "Correção de bugs e implementação de melhorias."
+          "Desenvolvimento de funcionalidades envolvendo front-end e back-end.",
+          "Construção e integração de APIs REST para comunicação entre diferentes camadas da aplicação.",
+          "Desenvolvimento de interfaces utilizando React e TypeScript.",
+          "Implementação de funcionalidades e regras de negócio utilizando Java e Node.js.",
+          "Manipulação e persistência de dados utilizando MariaDB.",
+          "Investigação e resolução de problemas técnicos em colaboração com a equipe.",
         ],
         results: [
-          "Melhoria da eficiência do sistema.",
-          "Evolução técnica em desenvolvimento web.",
-          "Aprendizado prático em projetos reais."
-        ]
+          "Ampliação da minha visão sobre integração entre front-end, back-end, APIs e banco de dados.",
+          "Evolução na implementação e consumo de APIs e na tradução de regras de negócio para código.",
+          "Fortalecimento da capacidade de investigar problemas considerando diferentes camadas de uma aplicação.",
+        ],
+        technologies: [
+          "Java",
+          "MariaDB",
+          "React",
+          "TypeScript",
+          "Node.js",
+          "REST API",
+        ],
+        skills: [
+          "Desenvolvimento Full Stack",
+          "Integração de APIs",
+          "Regras de Negócio",
+          "Resolução de Problemas",
+          "Arquitetura de Software",
+          "Trabalho em Equipe",
+        ],
       },
 
       4: {
-        company: "UniFavip Wyden — Projeto SPM",
-        role: "Product Owner",
-        type: "Aprendiz",
+        company: "UniFavip Wyden · Secretaria da Mulher de Caruaru",
+        role: "Product Owner — SPM",
         period: "abr de 2023 - jul de 2024",
+        type: "Projeto acadêmico voluntário",
         location: "Caruaru, Pernambuco, Brasil · Remoto",
         about:
-          "Projeto acadêmico para desenvolvimento de um software de gestão pública.",
+          "Atuei como Product Owner no desenvolvimento de um sistema de gestão pública para a Secretaria da Mulher de Caruaru. A experiência marcou minha evolução de uma atuação predominantemente técnica para uma visão mais ampla sobre produto, negócio, usuários e organização de equipes.",
         activities: [
-          "Liderança da equipe como Product Owner.",
-          "Aplicação de Scrum e Kanban.",
-          "Alinhamento com stakeholders."
+          "Gestão e priorização do backlog considerando necessidades dos usuários, objetivos do projeto e capacidade da equipe.",
+          "Levantamento de necessidades junto aos stakeholders e transformação das demandas em requisitos e funcionalidades.",
+          "Acompanhamento das entregas e organização do fluxo de desenvolvimento utilizando Scrum e Kanban.",
+          "Participação na definição de funcionalidades relacionadas a agendamentos, estoque, materiais, campanhas e iniciativas.",
+          "Mediação entre necessidades de negócio e implementação técnica, apoiando a equipe na compreensão dos requisitos.",
+          "Participação em decisões relacionadas à experiência do usuário, arquitetura e organização das funcionalidades.",
         ],
         results: [
-          "Entrega de sistema funcional.",
-          "Desenvolvimento de visão estratégica de produto.",
-          "Aprimoramento em gestão e liderança."
-        ]
-      }
+          "Entrega de um sistema funcional voltado à organização de processos da gestão pública.",
+          "Maior organização do desenvolvimento por meio da estruturação e priorização contínua do backlog.",
+          "Desenvolvimento de experiência prática em liderança, comunicação com stakeholders e tomada de decisão de produto.",
+          "Experiência que consolidou minha atuação na interseção entre tecnologia, produto e experiência do usuário.",
+        ],
+        technologies: [
+          "Scrum",
+          "Kanban",
+          "Gestão de Produto",
+          "HTML",
+          "CSS",
+          "JavaScript",
+        ],
+        skills: [
+          "Product Ownership",
+          "Gestão de Backlog",
+          "Liderança",
+          "Stakeholders",
+          "Visão de Produto",
+          "UX",
+        ],
+      },
     },
   },
+  projectsSection: {
+    titleStart: "Projetos onde código encontra",
+    product: "produto",
+    connector: "e",
+    experience: "experiência",
+    description:
+      "Produtos e experiências que conectam engenharia, interface, regras de negócio e acessibilidade.",
+    desktopHint: "Passe o mouse para explorar",
+    mobileHint: "Deslize para explorar",
+  },
+
   projects: [
     {
       title: "APAE - LTD - UNIFAVIP",
+      summary:
+        "Projeto de tecnologia assistiva desenvolvido para apoiar crianças com deficiência intelectual e múltipla por meio de atividades interativas voltadas ao desenvolvimento cognitivo e motor.",
       description:
-        "Projeto acadêmico desenvolvido para auxiliar crianças com deficiência intelectual e múltipla a desenvolver habilidades cognitivas e motoras.",
-      techs: ["HTML", "CSS", "JavaScript", "Trabalho em Equipe", "Acessibilidade", "GIT | GitHub"],
+        "Projeto acadêmico desenvolvido em parceria com a APAE com o objetivo de utilizar tecnologia como apoio ao desenvolvimento de crianças com deficiência intelectual e múltipla. A solução reúne atividades interativas voltadas a habilidades cognitivas e motoras, considerando acessibilidade, simplicidade de interação e adequação da interface ao público atendido. O projeto também proporcionou contato com um contexto real de uso, reforçando a importância de desenvolver experiências digitais a partir das necessidades dos usuários.",
+      features: [
+        "Desenvolvimento de atividades interativas voltadas ao desenvolvimento cognitivo e motor.",
+        "Construção de interfaces considerando princípios de acessibilidade e facilidade de utilização.",
+        "Desenvolvimento colaborativo e versionamento do projeto utilizando Git e GitHub.",
+      ],
+      techs: [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Acessibilidade",
+        "UX/UI",
+        "GIT | GitHub",
+      ],
     },
     {
-      title: "Vistorias Software",
+      title: "Vistoria Software",
+      summary:
+        "Plataforma full-stack para gerenciamento de vistorias veiculares, reunindo autenticação, controle de status, aprovações, validações e integração entre aplicação web, API e banco de dados.",
       description:
-        "Sistema web para gestão de vistorias veiculares, com fluxo de aprovação, controle de status, autenticação de usuários e integração entre front-end e back-end.",
+        "Sistema full-stack desenvolvido para centralizar e organizar o processo de gestão de vistorias veiculares. A aplicação permite acompanhar diferentes etapas de uma vistoria, controlar status e fluxos de aprovação, autenticar usuários e estruturar informações operacionais de forma consistente. O projeto foi desenvolvido com separação entre front-end e back-end, validação de dados, autenticação baseada em JWT e persistência em banco PostgreSQL, explorando uma arquitetura organizada em camadas.",
+      features: [
+        "Desenvolvimento do front-end utilizando React, TypeScript e Tailwind CSS.",
+        "Criação de formulários tipados e validações utilizando React Hook Form e Zod.",
+        "Desenvolvimento e integração com API utilizando Node.js, Fastify e Prisma.",
+        "Implementação de autenticação e autorização utilizando JWT.",
+        "Modelagem e persistência de dados utilizando PostgreSQL.",
+      ],
       techs: [
         "React",
         "TypeScript",
         "Tailwind CSS",
+        "React Hook Form",
+        "Zod",
         "Node.js",
+        "Fastify",
         "Prisma",
         "PostgreSQL",
         "JWT",
-        "Git | GitHub",
+        "Arquitetura em camadas",
       ],
     },
     {
       title: "AGENDA AI",
+      summary:
+        "Aplicação mobile para apoiar profissionais de saúde na organização de pacientes, consultas e agendamentos, combinando experiência mobile, Firebase e recursos de inteligência artificial.",
       description:
-        "Projeto mobile que utiliza inteligência artificial para ajudar os médicos sócios a organizar agendamentos, consultas e pacientes de forma eficiente. Este projeto foi desenvolvido em equipe e eu fiquei responsável pelo desenvolvimento da interface e mobile utilizando React Native e a integração com o firebase.",
-      techs: ["React Native", "TypeScript", "Firebase", "Inteligência Artificial", "UX/UI", "GIT | GitHub"],
+        "Aplicação mobile desenvolvida em equipe para auxiliar profissionais de saúde na organização da rotina de atendimento, concentrando informações sobre pacientes, consultas e agendamentos em uma experiência mobile. O projeto também explorou o uso de inteligência artificial como apoio às atividades do usuário. Minha atuação esteve principalmente no desenvolvimento da interface, construção da experiência de uso e integração da aplicação com os serviços do Firebase.",
+      features: [
+        "Desenvolvimento das principais interfaces da aplicação utilizando React Native.",
+        "Construção e melhoria dos fluxos de navegação e experiência do usuário.",
+        "Integração da aplicação com serviços do Firebase.",
+        "Participação nas decisões de interface e organização das funcionalidades mobile.",
+      ],
+      techs: [
+        "React Native",
+        "TypeScript",
+        "Firebase",
+        "Inteligência Artificial",
+        "UX/UI",
+        "GIT | GitHub",
+      ],
     },
     {
-      title: "USER PLATFORM",
+      title: "SIAGI",
+      summary:
+        "Plataforma da Direito Ágil para gestão de atendimentos, casos e redes de proteção. Atuo transformando regras de negócio e necessidades dos usuários em funcionalidades, integrações e melhorias de UX.",
       description:
-        "Projeto desenvolvido com o objetivo de práticar e desenvolver minhas habilidades em Angular, TypeScript e SCSS, criando uma plataforma de usuários com conceitos de componentiação e estilização.",
-      techs: ["Angular v17", "TypeScript", "SCSS", "GIT | GitHub"],
-    },
-    {
-      title: "CHAMADOS",
-      description:
-        "Projeto Full Stack desenvolvido para gerenciar chamados técnicos em uma empresa de TI. O sistema permite o cadastro, acompanhamento e resolução de chamados, facilitando a comunicação entre clientes e equipe técnica. Esse projeto foi uma oportunidade para aplicar meus conhecimentos em React no front-end e Firebase como API.",
-      techs: ["React", "Auth", "Firebase", "TypeScript", "CSS", "GIT | GitHub"],
+        "O SIAGI é uma plataforma profissional desenvolvida pela Direito Ágil para apoiar organizações e serviços ligados à gestão pública, atendimento e redes de proteção. Atuo diretamente na evolução do produto, transformando necessidades dos usuários e regras de negócio em soluções dentro da aplicação. Minha atuação envolve desenvolvimento de funcionalidades, integração com APIs, arquitetura de componentes, manutenção de fluxos complexos e melhoria contínua da experiência de uso em módulos como atendimentos, gestão de casos, banco de pessoas, agendamentos e rede de enfrentamento.",
+      features: [
+        "Desenvolvimento e evolução de funcionalidades em diferentes módulos da plataforma.",
+        "Transformação de regras de negócio complexas em fluxos e interfaces funcionais.",
+        "Integração do front-end Angular com APIs REST.",
+        "Desenvolvimento de componentes reutilizáveis e organização da arquitetura da aplicação.",
+        "Construção e manutenção de módulos de atendimentos, casos, banco de pessoas e agendamentos.",
+        "Desenvolvimento de funcionalidades relacionadas à rede de enfrentamento e serviços públicos.",
+        "Melhorias contínuas de usabilidade, acessibilidade e experiência dos usuários.",
+      ],
+      techs: [
+        "Angular",
+        "TypeScript",
+        "SCSS",
+        "Angular Material",
+        "RxJS",
+        "REST API",
+        "Arquitetura de Componentes",
+        "UX/UI",
+        "Regras de Negócio",
+        "GIT | GitHub",
+      ],
     },
     {
       title: "REACTIVE FORMS",
+      summary:
+        "Laboratório desenvolvido em Angular para explorar Reactive Forms, formulários dinâmicos, validações, estados e estratégias para construção de formulários mais escaláveis e manuteníveis.",
       description:
-        "Projeto desenvolvido em Angular para aprender o uso de Reactive Forms na prática e seus diferentes níveis de complexidades.",
-      techs: ["Angular v17", "TypeScript", "Reactive Forms"],
+        "Projeto técnico criado para aprofundar conhecimentos sobre Reactive Forms no Angular por meio da implementação de formulários com diferentes níveis de complexidade. A aplicação explora criação e manipulação de controles, validações, formulários dinâmicos e gerenciamento de estados, servindo como laboratório para estudar estratégias utilizadas na construção de formulários mais organizados, reutilizáveis e fáceis de manter.",
+      features: [
+        "Criação de formulários utilizando Reactive Forms.",
+        "Implementação de validações e gerenciamento de estados dos campos.",
+        "Construção de estruturas de formulário dinâmicas.",
+        "Exploração de estratégias para organização e reutilização de formulários Angular.",
+      ],
+      techs: [
+        "Angular v17",
+        "TypeScript",
+        "Reactive Forms",
+      ],
     },
   ],
   education: {
     sectionTitle: "Educação",
+    header: {
+      start: "Formação que sustenta minha",
+      technical: "evolução técnica",
+      connector: "e de",
+      product: "produto",
+      description:
+        "Minha formação acadêmica e cursos complementares fazem parte de um processo contínuo de evolução entre tecnologia, produto e experiência.",
+    },
     degree: "Formação Acadêmica",
     certificatesLabel: "Certificações",
-    status: { completed: "Concluído", ongoing: "Em andamento" },
-
+    degreeLabel: "Formação acadêmica",
+    certificatesSection: "Certificações e cursos",
+    details: "Principais aprendizados",
+    continuous: "Aprendizado contínuo",
+    degreeConnector: "em",
+    status: {
+      completed: "Concluído",
+      ongoing: "Em andamento",
+    },
     items: [
       {
         id: 1,
@@ -187,9 +444,9 @@ export const pt = {
           "Fundamentos de engenharia de software e arquitetura",
           "Desenvolvimento de aplicações web modernas",
           "Versionamento de código com Git e GitHub",
-          "Boas práticas de código, organização e manutenção"
-        ]
-      }
+          "Boas práticas de código, organização e manutenção",
+        ],
+      },
     ],
     certificates: [
       {
@@ -199,9 +456,17 @@ export const pt = {
         year: "2024",
         workload: "154h",
         skills: [
-          "Angular", "TypeScript", "Componentização", "RxJS", "Reactive Forms",
-          "Angular Router", "Dependency Injection", "Boas práticas", "Arquitetura Front-end", "Angular Material"
-        ]
+          "Angular",
+          "TypeScript",
+          "Componentização",
+          "RxJS",
+          "Reactive Forms",
+          "Angular Router",
+          "Dependency Injection",
+          "Boas práticas",
+          "Arquitetura Front-end",
+          "Angular Material",
+        ],
       },
       {
         id: 2,
@@ -209,7 +474,12 @@ export const pt = {
         institution: "DIO",
         year: "2025",
         workload: "41h",
-        skills: ["Lógica de programação", "Algoritmos", "Estruturas de dados", "Boas práticas"]
+        skills: [
+          "Lógica de programação",
+          "Algoritmos",
+          "Estruturas de dados",
+          "Boas práticas",
+        ],
       },
       {
         id: 3,
@@ -217,7 +487,17 @@ export const pt = {
         institution: "Udemy",
         year: "2025",
         workload: "18h",
-        skills: ["React", "TypeScript", "Hooks", "Context API", "Firebase", "Componentização", "Gerenciamento de estado", "Boas práticas", "Arquitetura Front-end"]
+        skills: [
+          "React",
+          "TypeScript",
+          "Hooks",
+          "Context API",
+          "Firebase",
+          "Componentização",
+          "Gerenciamento de estado",
+          "Boas práticas",
+          "Arquitetura Front-end",
+        ],
       },
       {
         id: 4,
@@ -225,9 +505,21 @@ export const pt = {
         institution: "Coursera",
         year: "2024",
         workload: "54h",
-        skills: ["Java", "Programação Orientada a Objetos", "Spring Boot", "JPA / Hibernate", "JDBC", "SQL", "UML", "MySQL", "MongoDB", "Arquitetura Back-end", "Boas práticas"]
-      }
-    ]
+        skills: [
+          "Java",
+          "Programação Orientada a Objetos",
+          "Spring Boot",
+          "JPA / Hibernate",
+          "JDBC",
+          "SQL",
+          "UML",
+          "MySQL",
+          "MongoDB",
+          "Arquitetura Back-end",
+          "Boas práticas",
+        ],
+      },
+    ],
   },
   contact: {
     sectionTitle: "Contato",
@@ -291,5 +583,45 @@ export const pt = {
       whatsappMessage: (name: string, email: string, phone: string, message: string) =>
         `Olá! Gostaria de entrar em contato.\n\nNome: ${name}\nEmail: ${email}\nTelefone: ${phone || "-"}\n\nMensagem:\n${message}`,
     },
-  }
+  },
+  footer: {
+    description: "Engenharia de Software · Produto · UX e Acessibilidade",
+    createdWith: "Criado com código e intenção",
+    backToTop: "Voltar ao topo",
+    backToHome: "Voltar ao início",
+  },
+  services: {
+    eyebrow: "Meus Serviços",
+    title: {
+      start: "Do problema à",
+      highlight: "solução",
+    },
+    description:
+      "Da ideia à implementação, conecto engenharia, produto e experiência para construir soluções digitais funcionais, escaláveis e bem pensadas.",
+    items: {
+      websites: {
+        title: "Websites & E-commerce",
+        description:
+          "Sites institucionais, landing pages e lojas virtuais responsivas, com foco em identidade visual, experiência do usuário e conversão.",
+      },
+      applications: {
+        title: "Aplicações Web & APIs",
+        description:
+          "Sistemas personalizados conectando interfaces, APIs, autenticação, regras de negócio, integrações e persistência de dados.",
+      },
+      product: {
+        title: "Produto & UX",
+        description:
+          "Estruturação de fluxos, requisitos e funcionalidades a partir de problemas reais, buscando clareza, usabilidade e valor para o usuário.",
+      },
+    },
+    differential: {
+      eyebrow: "Diferencial",
+      label: "Presente em todas as soluções",
+      title: "Acessibilidade não é complemento. É parte do produto.",
+      description:
+        "Acessibilidade faz parte das decisões de interface, interação e experiência desde a concepção, contribuindo para produtos mais claros, inclusivos e adequados a diferentes contextos de uso.",
+    },
+    contact: "Vamos conversar",
+  },
 }
