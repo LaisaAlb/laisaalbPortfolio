@@ -48,7 +48,9 @@ export function ProjectCard({
     if (!open) return
 
     const handleEscape = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setOpen(false)
+      if (event.key === "Escape") {
+        setOpen(false)
+      }
     }
 
     window.addEventListener("keydown", handleEscape)
@@ -233,7 +235,7 @@ export function ProjectCard({
             exit={{ opacity: 0 }}
             transition={{ duration: 0.25 }}
             onMouseDown={() => setOpen(false)}
-            className="fixed inset-0 z-[100] flex items-center justify-center bg-[#0B1220]/70 p-3 backdrop-blur-md sm:p-6"
+            className="fixed inset-0 z-[9999] flex items-center justify-center bg-[#0B1220]/70 p-3 backdrop-blur-md sm:p-6"
           >
             <motion.div
               initial={{ opacity: 0, y: 30, scale: 0.97 }}
@@ -246,18 +248,7 @@ export function ProjectCard({
               onMouseDown={(event) => event.stopPropagation()}
               className="relative max-h-[92vh] w-full max-w-[1080px] overflow-y-auto rounded-[26px] border border-[rgb(var(--color-border))] bg-[rgb(var(--surface))] shadow-[0_40px_120px_rgba(0,0,0,0.28)] dark:border-white/10"
             >
-              <div className="sticky top-0 z-30 flex justify-end p-4">
-                <button
-                  type="button"
-                  onClick={() => setOpen(false)}
-                  aria-label="Fechar projeto"
-                  className="flex h-10 w-10 items-center justify-center rounded-xl border border-[rgb(var(--color-border))] bg-[rgb(var(--surface)/0.85)] text-[rgb(var(--color-text))] shadow-sm backdrop-blur-xl transition-all duration-300 hover:border-[rgb(var(--accent)/0.35)] hover:text-[rgb(var(--accent))] dark:border-white/10"
-                >
-                  <X size={18} strokeWidth={1.8} />
-                </button>
-              </div>
-
-              <div className="px-5 pb-8 sm:px-8 sm:pb-10 lg:px-10 lg:pb-12">
+              <div className="px-5 pb-8 pt-5 sm:px-8 sm:pb-10 sm:pt-8 lg:px-10 lg:pb-12 lg:pt-10">
                 <div className="relative aspect-[16/7] overflow-hidden rounded-2xl border border-[rgb(var(--color-border))] bg-[rgb(var(--color-bg-secondary))] dark:border-white/10">
                   <img
                     src={project.image}
@@ -266,6 +257,15 @@ export function ProjectCard({
                   />
 
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0B1220]/20 to-transparent" />
+
+                  <button
+                    type="button"
+                    onClick={() => setOpen(false)}
+                    aria-label="Fechar projeto"
+                    className="absolute right-4 top-4 z-30 flex h-10 w-10 items-center justify-center rounded-xl border border-white/20 bg-[#0B1220]/55 text-white shadow-lg backdrop-blur-xl transition-all duration-300 hover:scale-105 hover:border-white/40 hover:bg-[#0B1220]/75 sm:right-5 sm:top-5"
+                  >
+                    <X size={18} strokeWidth={1.8} />
+                  </button>
                 </div>
 
                 <div className="mt-8 grid gap-10 lg:grid-cols-[0.75fr_1.25fr]">
@@ -287,6 +287,7 @@ export function ProjectCard({
                             {project.role && (
                               <span className="h-1 w-1 rounded-full bg-[rgb(var(--accent))]" />
                             )}
+
                             <span>{project.category}</span>
                           </>
                         )}
@@ -296,6 +297,7 @@ export function ProjectCard({
                             {(project.role || project.category) && (
                               <span className="h-1 w-1 rounded-full bg-[rgb(var(--accent))]" />
                             )}
+
                             <span>{project.year}</span>
                           </>
                         )}
@@ -348,14 +350,11 @@ export function ProjectCard({
                           href={project.github}
                           target="_blank"
                           rel="noreferrer"
-                          className="group inline-flex min-h-[46px] items-center justify-center gap-3 rounded-xl bg-[rgb(var(--primary))] px-5 text-sm font-semibold text-white shadow-[0_10px_28px_rgb(var(--primary)/0.14)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[rgb(var(--primary-hover))] dark:bg-[rgb(var(--secondary))]"
+                          className="group inline-flex min-h-[46px] items-center justify-center gap-3 rounded-xl bg-[rgb(var(--primary))] px-5 text-sm font-semibold text-white shadow-[0_10px_28px_rgb(var(--primary)/0.14)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[rgb(var(--primary-hover))] dark:bg-blue-600 dark:hover:bg-blue-700"
                         >
                           <Github size={17} strokeWidth={1.8} />
                           Ver código
-                          <ArrowUpRight
-                            size={15}
-                            className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                          />
+                          <ArrowUpRight size={15} className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                         </a>
                       )}
 
@@ -367,10 +366,7 @@ export function ProjectCard({
                           className="group inline-flex min-h-[46px] items-center justify-center gap-3 rounded-xl border border-[rgb(var(--color-border))] px-5 text-sm font-semibold text-[rgb(var(--color-text))] transition-all duration-300 hover:-translate-y-0.5 hover:border-[rgb(var(--secondary)/0.35)] hover:text-[rgb(var(--secondary))] dark:border-white/10"
                         >
                           Ver projeto
-                          <ArrowUpRight
-                            size={15}
-                            className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                          />
+                          <ArrowUpRight size={15} className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                         </a>
                       )}
                     </div>
