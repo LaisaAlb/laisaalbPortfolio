@@ -1,0 +1,10 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/portfolio", "destination": "/portfolio/index.html" },
+    { "source": "/educacao", "destination": "/educacao/index.html" },
+    { "source": "/experiencias", "destination": "/experiencias/index.html" },
+    { "source": "/sobre", "destination": "/sobre/index.html" }
+  ]
+}

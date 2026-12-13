@@ -1,0 +1,29 @@
+# Retrato da hero: design e código
+
+- Ferramenta: `image_gen.imagegen`, modo integrado de edição, com fundo transparente.
+- Referência de identidade: `src/assets/images/laisaFoto1.png` (original preservado).
+- Referência visual: composição de hero enviada no chat, com retrato central dividido entre arte e fotografia, e textos sobre design e desenvolvimento nas laterais.
+- Resultado salvo: `public/media/laisa-design-code.png` — 1122 × 1402, RGBA.
+- Arquivo servido após refinamento: `public/media/laisa-design-code-v2.webp`, reencodificado com Sharp em qualidade 88, preservando dimensões e canal alfa. As versões anteriores permanecem preservadas.
+- Componente: `src/components/SplitHero.jsx`.
+- Aplicação final: fundo `#141414`, títulos `#F6F3EE`, textos de apoio `#8A8A8A` e destaques `#C7F36B`. A composição segue a referência, com a paleta pessoal aplicada ao layout; a imagem transparente conserva a pele, o cabelo e a roupa naturais.
+- A imagem é uma interpretação artística feita com IA a partir da foto real. A página Sobre conserva o recorte fotográfico anterior.
+- A entrada é coordenada: retrato com deslocamento vertical de 8 px; textos de design e código pelas respectivas laterais, com 14 px; identificação e ações com 6 px. As entradas duram 460 ms, com intervalos de até 100 ms, e não bloqueiam a navegação.
+- Mouse ou foco nos links de design/código realçam sutilmente a metade correspondente e o título. O foco por teclado tem prioridade sobre o mouse. Duas cópias decorativas da mesma imagem, mascaradas e alinhadas, fazem o realce por brilho/contraste; não deslocam o rosto e são ocultadas de leitores de tela.
+- Links têm extensão do sublinhado e deslocamento da seta. O CTA responde à pressão com escala de 0,98. Em toque, não há hover persistente nem realce em camadas do retrato; permanecem entrada e retorno ao pressionar.
+- `prefers-reduced-motion` apresenta o conteúdo imediatamente, desativa entradas, transições, deslocamentos e compressão, mantendo apenas mudanças de cor/tonalidade. Não há flutuação contínua, zoom ou recorte animado do rosto.
+- As duas perspectivas têm links para projetos reais: APAE (interface e acessibilidade) e Vistoria Software (desenvolvimento full stack). Os textos mantêm PT, EN e ES.
+
+## Prompt final
+
+```text
+Use case: identity-preserve / style-transfer. Asset type: transparent hero portrait for a personal portfolio. Edit target and sole identity reference: the supplied real photograph of the woman Laísa Albuquerque. Create a polished split creative/developer portrait of THIS SAME WOMAN, centered, facing forward, head and upper torso, full curly hair silhouette and shoulders visible. Preserve her recognizable facial identity, face proportions, curly dark hair, natural smile, skin tone, white sleeveless blouse and delicate necklace from the photograph; do not masculinize, idealize, replace or change her identity. One precisely aligned portrait with a clean vertical conceptual split through the center of her face: the viewer's RIGHT half remains a natural, high quality photographic portrait with realistic skin and hair; the viewer's LEFT half becomes a sophisticated graphic painted portrait using expressive dry brush strokes and ink shapes in lime green #C7F36B, charcoal #141414, soft white #F6F3EE and a little muted sage. Facial features on the painted half must retain her likeness and align seamlessly with the photographic half. The painted treatment extends into the left hair and shoulder, with a few tasteful loose brush marks around that silhouette, not a large rectangular painted background. Both halves show the same pose and expression, no doubled face, no offset. Composition: portrait approximately 4:5, bust crop with comfortable headroom, entire hair top visible, broad shoulders and upper chest ending at bottom, face prominent and suitable for display in a center column on a light off-white web hero. Actual TRANSPARENT alpha background around the entire subject and paint strokes, no scenery, no solid background, no fake checkerboard. No text, no code snippets, no labels, no icons, no logos, no border, no mockup. This is the portrait asset only, not a screenshot of the website.
+```
+
+## Refinamento de acabamento
+
+Ferramenta integrada `image_gen.imagegen`, editando `public/media/laisa-design-code.png`. Resultado preservado em `public/media/laisa-design-code-v2.png`, com versão WebP para o site. O objetivo foi limpar franjas e melhorar a transição entre os tratamentos, mantendo a identidade e a composição existentes.
+
+```text
+Use case: identity-preserve / precise-object-edit. Edit target: this existing transparent split artistic/photographic portrait of Laísa Albuquerque, already approved as the hero concept. Make a very restrained production cleanup ONLY. Preserve the same recognizable woman, exact facial proportions, expression, smile, gaze, curly hair, pose, white blouse, necklace, lighting, crop and overall placement. Do not redesign the portrait or change her face. Preserve the viewer-left lime green #C7F36B / charcoal #141414 / off-white #F6F3EE painted treatment and viewer-right natural photographic half. Clean residual gray/brown background matte outside the right hair silhouette, remove stray red/yellow pixel fringes and isolated edge noise around the silhouette, preserving natural fine curls and intentional lime brushstrokes. Refine the central meeting between painted and photographic treatment with a very narrow natural brush-texture transition while retaining the clearly readable two-half concept and perfectly aligned features. No extra painted areas on the photographic half, no extra decoration. Keep REAL TRANSPARENT alpha outside the subject and intentional paint marks, suitable on #141414 black. No glow, no drop shadow, no border, no text, no solid background or fake checkerboard. Keep the same portrait aspect and full hair and shoulders framing.
+```

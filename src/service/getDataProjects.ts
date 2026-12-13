@@ -1,9 +1,9 @@
 import { Baby, Search, Brain, Scale, FileText } from "lucide-react"
-import Apae from "../assets/images/projects/apae.png"
-import VistoriaSoftware from "../assets/images/projects/vistoriasSoftware.png"
-import Siagi from "../assets/images/projects/siagi.png"
-import ReactiveForms from "../assets/images/projects/reactiveForms.png"
-import AgendaAI from "../assets/images/projects/AgendaAI.png"
+const Apae = "/media/apae.jpg"
+const VistoriaSoftware = "/media/vistorias.jpg"
+const Siagi = "/media/direito-agil.jpg"
+const ReactiveForms = "/media/forms.jpg"
+const AgendaAI = "/media/agenda.jpg"
 
 export const projects = [
   {

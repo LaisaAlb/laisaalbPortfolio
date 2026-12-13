@@ -1,12 +1,12 @@
-import {Outlet} from "react-router-dom"
-import Navbar from "../components/Navbar/Navbar"
-import Footer from "../components/Footer/Footer"
+import type { ReactNode } from "react"
+import { useLocation } from "react-router-dom"
+import SiteHeader from "../components/SiteHeader"
+import SiteFooter from "../components/SiteFooter"
+import PageNavigator from "../components/PageNavigator"
 
-export default function MainLayout() {
+export default function MainLayout({ children }: { children: ReactNode }) {
+  const { pathname } = useLocation()
   return (
-    <div className="min-h-screen overflow-x-hidden">
-      <Navbar />
-      <main><Outlet /></main>
-    </div>
+    <><SiteHeader key={`header-${pathname}`} />{children}<PageNavigator /><SiteFooter /></>
   )
 }

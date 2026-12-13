@@ -201,7 +201,7 @@ export const es = {
       },
 
       3: {
-        company: "G3",
+        company: "G3 - Soluções em Tecnologia",
         role: "Desarrolladora Full Stack",
         period: "",
         type: "",
@@ -435,8 +435,8 @@ export const es = {
         field: "Ciencias de la Computación",
         institution: "Universidad Unifavip | Facultades Integradas Vale do Ipojuca",
         startYear: "2023",
-        endYear: "Actual",
-        status: "ongoing",
+        endYear: "2026",
+        status: "completed",
         highlights: [
           "Lógica de programación y estructuras de datos aplicadas",
           "Programación orientada a objetos con enfoque en buenas prácticas",
