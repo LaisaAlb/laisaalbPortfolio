@@ -71,7 +71,8 @@ main>*{min-width:0}
 .header-inner{height:84px;display:flex;justify-content:space-between;align-items:center;gap:24px}
 .wordmark{display:inline-flex;align-items:center;flex-shrink:0;min-height:44px}
 .brand{display:inline-flex;align-items:center;gap:12px}
-.brand-monogram{width:58px;height:auto;flex-shrink:0}
+.brand-monogram{width:116px;height:auto;flex-shrink:0}
+.brand-signature .brand-monogram{width:142px}
 .brand-name{font:500 20px/.95 var(--font-title);letter-spacing:-.05em;color:var(--text-main)}
 .brand-accent{display:inline-block;position:relative}
 .brand-accent::after{content:'';position:absolute;top:-.07em;right:-.04em;width:.22em;height:.09em;background:var(--amber-600);transform:skew(-30deg)}

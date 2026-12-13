@@ -1,24 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 72" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 56" fill="none">
   <defs>
-    <linearGradient id="alb-orange" x1="8" y1="8" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F59E0B" />
-      <stop offset="55%" stop-color="#D97706" />
-      <stop offset="100%" stop-color="#F4D6B0" />
+    <linearGradient id="alb-a-grad" x1="30" y1="8" x2="70" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F4D6B0" />
+      <stop offset="45%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
     </linearGradient>
-    <linearGradient id="alb-border" x1="0" y1="0" x2="136" y2="72" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#D97706" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#5BC0DE" stop-opacity="0.5" />
+    <linearGradient id="alb-code-grad" x1="0" y1="10" x2="184" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5BC0DE" />
+      <stop offset="100%" stop-color="#38BDF8" />
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="132" height="68" rx="16" fill="#0B132B" stroke="url(#alb-border)" stroke-width="2.5" />
-  <!-- Bold geometric A -->
-  <path d="M22 54 L37 18 L52 54" stroke="url(#alb-orange)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M28 42 L46 42" stroke="#F4D6B0" stroke-width="5" stroke-linecap="round" />
-  <!-- Sleek l -->
-  <path d="M67 18 L67 54" stroke="#F8FAFC" stroke-width="6.5" stroke-linecap="round" />
-  <!-- Clean b -->
-  <path d="M84 18 L84 54" stroke="#F8FAFC" stroke-width="6.5" stroke-linecap="round" />
-  <circle cx="96" cy="43" r="11" stroke="#5BC0DE" stroke-width="6" />
-  <!-- Subtle orange dot accent -->
-  <circle cx="117" cy="22" r="4" fill="#D97706" />
+
+  <!-- Left < bracket -->
+  <path d="M24 14 L8 28 L24 42" stroke="url(#alb-code-grad)" stroke-width="5.5" stroke-linecap="square" stroke-linejoin="miter" />
+
+  <!-- Bold geometric A (Designer orange) -->
+  <path fill="url(#alb-a-grad)" d="M48 8 L56 8 L70 46 L60.5 46 L57 36.5 L42.5 36.5 L39 46 L30 46 L48 8 Z M45.2 29.5 L54.4 29.5 L49.8 16.8 Z" />
+
+  <!-- Slanted designer accent bar on A -->
+  <path d="M40 33 L58 29.5" stroke="#0B132B" stroke-width="2" />
+
+  <!-- Bold l -->
+  <path fill="#F8FAFC" d="M76 8 L84.5 8 L84.5 46 L76 46 Z" />
+
+  <!-- Bold b -->
+  <path fill="#F8FAFC" fill-rule="evenodd" clip-rule="evenodd" d="M93 8 L101.5 8 L101.5 22.8 C103.8 20.3 107.2 19 111.2 19 C119.8 19 125.5 25.2 125.5 33 C125.5 40.8 119.8 47 111.2 47 C107.2 47 103.8 45.6 101.5 43.2 L101.5 46 L93 46 L93 8 Z M109.5 26 C104.8 26 101.5 29 101.5 33 C101.5 37 104.8 40 109.5 40 C114.2 40 117.2 37 117.2 33 C117.2 29 114.2 26 109.5 26 Z" />
+
+  <!-- Right /> -->
+  <path d="M144 12 L132 44" stroke="#F59E0B" stroke-width="4.5" stroke-linecap="round" />
+  <path d="M153 14 L169 28 L153 42" stroke="url(#alb-code-grad)" stroke-width="5.5" stroke-linecap="square" stroke-linejoin="miter" />
 </svg>

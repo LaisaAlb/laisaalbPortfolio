@@ -4,15 +4,11 @@ export default function Brand({ signature = false }) {
       <img
         className="brand-monogram"
         src="/brand/la-monogram.svg"
-        width="136"
-        height="72"
+        width="184"
+        height="56"
         alt=""
         decoding="async"
       />
-      <span className="brand-name">
-        La<span className="brand-accent">í</span>sa
-        <span className="brand-lastname">Albuquerque</span>
-      </span>
     </span>
   )
 }
