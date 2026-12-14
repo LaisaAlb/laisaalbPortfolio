@@ -455,7 +455,7 @@ main>*{min-width:0}
 .institution{font-size:16px;color:var(--cream-200);margin-bottom:18px}
 .learning-list{font-size:15px;color:var(--text-muted);line-height:1.8}
 
-.academic-cards-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.academic-cards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .academic-proj-card{padding:28px;display:flex;flex-direction:column;gap:12px}
 .academic-proj-card h3{font-size:24px;color:var(--text-main)}
 .academic-proj-card p:not(.eyebrow){font-size:15px;color:var(--text-muted);line-height:1.7;flex:1}

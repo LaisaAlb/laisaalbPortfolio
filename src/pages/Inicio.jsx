@@ -9,7 +9,7 @@ import Hero from '../components/Hero'
 import { BlurText, SpotlightCard } from '../components/effects/ReactBits'
 import { UiverseBadge } from '../components/effects/Uiverse'
 
-const projectOrder = [5, 7, 2, 1, 3]
+const projectOrder = [5, 7, 2, 3]
 const techIcons = [Code2, Layers, Palette, GitBranch]
 const softIcons = [Users, MessageSquare, Lightbulb, ClipboardCheck, Sparkles]
 

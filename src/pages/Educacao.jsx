@@ -104,7 +104,7 @@ export default function Educacao() {
             <p className="research-meta">{c.researchProject.meta}</p>
           </SpotlightCard>
           <SpotlightCard className="academic-proj-card" spotlightColor="rgba(217, 119, 6, 0.16)">
-            <p className="eyebrow">2026 — Atual · UniFavip · APAE Caruaru</p>
+            <p className="eyebrow">LTD · UniFavip · APAE Caruaru · mar/2025 — dez/2026</p>
             <h3>Voz do Olhar</h3>
             <p>{t.experience.items[2].about}</p>
             <TextLink to="/#projeto-7">{c.viewProject}</TextLink>
@@ -114,12 +114,6 @@ export default function Educacao() {
             <h3>Secretaria da Mulher de Caruaru</h3>
             <p>{t.experience.items[4].about}</p>
             <TextLink to="/experiencias#experiencia-4">{c.relatedExperience}</TextLink>
-          </SpotlightCard>
-          <SpotlightCard className="academic-proj-card" spotlightColor="rgba(217, 119, 6, 0.16)">
-            <p className="eyebrow">LTD · UniFavip · APAE</p>
-            <h3>APAE - LTD - UNIFAVIP</h3>
-            <p>{c.cases[1].overview}</p>
-            <TextLink to="/#projeto-1">{c.viewProject}</TextLink>
           </SpotlightCard>
         </div>
       </section>

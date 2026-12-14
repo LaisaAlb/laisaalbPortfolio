@@ -163,11 +163,11 @@ export const es = {
       2: {
         company: "UniFavip Wyden · APAE Caruaru",
         role: "Líder Técnica — Voz do Olhar",
-        period: "2026 - Actualidad",
+        period: "mar de 2025 - dic de 2026 · Completado",
         type: "Proyecto académico",
         location: "Caruaru, Pernambuco, Brasil",
         about:
-          "Lidero técnicamente el desarrollo de Voz do Olhar, una solución de tecnología asistiva orientada a la comunicación y al desarrollo de personas autistas no verbales. Mi trabajo conecta ingeniería, producto, accesibilidad y validación en un contexto real junto a APAE.",
+          "Lideré técnicamente el desarrollo de Voz do Olhar, una solución de tecnología asistiva orientada a la comunicación y al desarrollo de personas autistas no verbales. Mi trabajo conectó ingeniería, producto, accesibilidad y validación en un contexto real junto a APAE.",
         activities: [
           "Responsabilidad sobre decisiones técnicas y evolución de la arquitectura de la aplicación.",
           "Organización y priorización del backlog, transformando necesidades identificadas en requisitos y entregas de producto.",
@@ -203,7 +203,7 @@ export const es = {
       3: {
         company: "G3 - Soluções em Tecnologia",
         role: "Desarrolladora Full Stack",
-        period: "",
+        period: "03/06/2024 - 02/06/2025",
         type: "",
         location: "",
         about:

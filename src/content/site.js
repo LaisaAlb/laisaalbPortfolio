@@ -96,10 +96,10 @@ const baseCopy = {
     academicProjectsLabel: 'Projetos & Pesquisa Acadêmica',
     academicProjectsDesc: 'Iniciativas de iniciação científica, extensão, liderança técnica e tecnologia assistiva desenvolvidas durante a graduação.',
     researchProject: {
-      eyebrow: 'Iniciação Científica · FADURPE',
+      eyebrow: 'Projeto de Pesquisa · FADURPE',
       title: 'Modelos de Linguagem para Comunicação Assistiva',
       desc: 'Projeto de pesquisa e inovação voltado ao estudo e desenvolvimento de soluções baseadas em modelos de linguagem aplicados à comunicação assistiva. A iniciativa explora o uso de Inteligência Artificial para apoiar a comunicação, promovendo maior acessibilidade e autonomia para pessoas com necessidades comunicacionais específicas.',
-      meta: 'Bolsista de Iniciação Científica · Coordenado pelo Prof. André Câmara Alves do Nascimento',
+      meta: 'Coordenado pelo Prof. André Câmara Alves do Nascimento',
     },
   },
   en: {
@@ -155,10 +155,10 @@ const baseCopy = {
     academicProjectsLabel: 'Academic Projects & Research',
     academicProjectsDesc: 'Scientific initiation, extension, technical leadership and assistive technology initiatives developed during my degree.',
     researchProject: {
-      eyebrow: 'Scientific Initiation · FADURPE',
+      eyebrow: 'Research Project · FADURPE',
       title: 'Language Models for Assistive Communication',
       desc: 'Research and innovation project focused on studying and developing language-model-based solutions applied to assistive communication, exploring Artificial Intelligence to support accessibility and autonomy for people with specific communication needs.',
-      meta: 'Undergraduate Research Fellow · Supervised by Prof. André Câmara Alves do Nascimento',
+      meta: 'Supervised by Prof. André Câmara Alves do Nascimento',
     },
   },
   es: {
@@ -204,10 +204,10 @@ const baseCopy = {
     academicProjectsLabel: 'Proyectos e Investigación Académica',
     academicProjectsDesc: 'Iniciativas de iniciación científica, extensión, liderazgo técnico y tecnología asistiva desarrolladas durante la carrera.',
     researchProject: {
-      eyebrow: 'Iniciación Científica · FADURPE',
+      eyebrow: 'Proyecto de Investigación · FADURPE',
       title: 'Modelos de Lenguaje para Comunicación Asistiva',
       desc: 'Proyecto de investigación e innovación enfocado en el estudio y desarrollo de soluciones basadas en modelos de lenguaje aplicadas a la comunicación asistiva, explorando la Inteligencia Artificial para promover mayor accesibilidad y autonomía.',
-      meta: 'Becaria de Iniciación Científica · Coordinado por el Prof. André Câmara Alves do Nascimento',
+      meta: 'Coordinado por el Prof. André Câmara Alves do Nascimento',
     },
   },
 }
